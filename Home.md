@@ -113,5 +113,10 @@ wait "$PID"
 ```
 
 
+robotupstart pcakage will use our launch file and copy it to 
+
+```/etc/ros/melodic/agv.d```
+
+
 
 
